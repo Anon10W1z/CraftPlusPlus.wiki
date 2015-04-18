@@ -1,0 +1,1 @@
+Welcome to the Craft++ wiki! Here you can find more information about Craft++.
