@@ -1,1 +1,1 @@
-Welcome to the Craft++ wiki! Here you can find more information about Craft++.
+Get all your Craft++ information at the [website](http://anon10w1z.github.io/CraftPlusPlus)
